@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/suzuki-shunsuke/ghalint/pkg/workflow"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 func TestContainer_UnmarshalYAML(t *testing.T) {

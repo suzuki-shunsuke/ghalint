@@ -7,7 +7,7 @@ import (
 	"os"
 
 	"github.com/suzuki-shunsuke/slog-error/slogerr"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 func ReadAction(p string, action *Action) error {
